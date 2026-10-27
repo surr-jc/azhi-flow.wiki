@@ -1,6 +1,6 @@
 # Troubleshooting
 
-Symptoms, causes and fixes for installing and running Azhi Flow.
+_Symptoms, causes and fixes for installing and running Azhi Flow._
 
 Start with `npx azhi doctor`. It checks the server, database, Temporal, workers online and live interpreter
 builds. `npx azhi setup` checks the machine for what OpenCode steps need.

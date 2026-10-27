@@ -1,6 +1,6 @@
 # The taint rule
 
-How Azhi fails to compile an ungated write after an agent has read untrusted data.
+_How Azhi fails to compile an ungated write after an agent has read untrusted data._
 
 Prompt injection works by smuggling instructions into data an agent reads (a ticket, an issue, a PR body, a web
 page), then hoping the agent acts on them. Azhi's answer is structural, and it runs at **compile time**.
@@ -47,6 +47,7 @@ tainted_write_ungated
 
 The plan lists every **taint path** with its gate, so a reviewer sees the exposure without reading the YAML.
 
+> [!WARNING]
 > **What this does not claim**
 >
 > The rule gates *writes*. It does not stop an agent from being misled in its analysis, and a guard is only as

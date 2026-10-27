@@ -1,16 +1,16 @@
 # MCP and the library
 
-MCP tools through a governed gateway, plus a versioned library of reusable MCP servers, agents, skills and commands with live marketplaces.
+_MCP tools through a governed gateway, plus a versioned library of reusable MCP servers, agents, skills and commands with live marketplaces._
 
 ## MCP in Azhi
 
 | Mode | State |
 |---|---|
-| Local **stdio** MCP servers called through the gateway, with ledger and policy | **Built** |
-| Admin-managed remote **Streamable HTTP** connections (`azhi mcp add`, OAuth supported), tool discovery, registration | **Built** |
-| The gateway **bridged into harnesses** over MCP, so OpenCode and the Claude Agent SDK use governed tools | **Built** |
-| Health, latency and cost metadata per tool | **Partly built** |
-| Workflows exposed as MCP tools | **Vision** |
+| Local **stdio** MCP servers called through the gateway, with ledger and policy | 🟢 **Built** |
+| Admin-managed remote **Streamable HTTP** connections (`azhi mcp add`, OAuth supported), tool discovery, registration | 🟢 **Built** |
+| The gateway **bridged into harnesses** over MCP, so OpenCode and the Claude Agent SDK use governed tools | 🟢 **Built** |
+| Health, latency and cost metadata per tool | 🟠 **Partly built** |
+| Workflows exposed as MCP tools | ⚪ **Vision** |
 
 ```bash
 npx azhi mcp add ...               # add a remote endpoint (--auth oauth when required)
@@ -42,8 +42,7 @@ Each asset can be exported for **OpenCode** (`opencode.jsonc`, `.opencode/...`) 
 `.claude/agents`, `.claude/skills`, `.claude/commands`). A workflow page can download everything attached to it
 as a bundle.
 
-> **Caution**
->
+> [!WARNING]
 > A `local` MCP server is a program that runs on a worker (`npx`, `uvx`, `docker`). The preview marks it "runs on
 > a worker". Import only ones whose source you trust. Secrets are never stored; definitions name `{env:NAME}`
 > variables.

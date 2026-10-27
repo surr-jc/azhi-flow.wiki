@@ -1,7 +1,8 @@
 # Local mode (no Docker)
 
-Run Azhi Flow on one machine with a single command: embedded PostgreSQL, Temporal's dev server, the server and a worker in one process.
+_Run Azhi Flow on one machine with a single command: embedded PostgreSQL, Temporal's dev server, the server and a worker in one process._
 
+> [!WARNING]
 > **Experimental**
 >
 > Local mode is for one person on one machine. The team install stays the supported production setup.

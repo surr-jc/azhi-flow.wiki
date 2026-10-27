@@ -1,6 +1,6 @@
 # The run plan
 
-How azhi plan marks every requirement and policy before anything executes, and refuses runs with blockers.
+_How azhi plan marks every requirement and policy before anything executes, and refuses runs with blockers._
 
 ```bash
 npx azhi plan examples/quality-report
@@ -49,8 +49,7 @@ Every policy rule is labelled per executor.
 | `subworkflow_missing`, `subworkflow_recursion` | A subworkflow target that is not published or that calls itself |
 | unsupported `memory_mb` | A script memory limit on a host without `prlimit` (macOS, Windows) |
 
-> **Tip**
->
+> [!TIP]
 > Run `azhi plan` in CI. Because it is deterministic and checks your workspace, it catches an unsatisfiable
 > workflow before the first scheduled run does. Scheduled workflows whose current plan has blockers also raise an
 > alert in Mission Control.

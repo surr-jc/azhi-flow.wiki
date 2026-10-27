@@ -1,9 +1,9 @@
 # All features
 
-A catalogue of what Azhi Flow does today, grouped by area, each with its status.
+_A catalogue of what Azhi Flow does today, grouped by area, each with its status._
 
-Everything below is on the `dev` branch unless marked **Partly built** or
-**Vision**.
+Everything below is on the `dev` branch unless marked 🟠 **Partly built** or
+⚪ **Vision**.
 
 ## Run workflows
 
@@ -15,7 +15,7 @@ Everything below is on the `dev` branch unless marked **Partly built** or
 | Schedules | Cron in IANA timezones; a published version's `trigger.schedule` becomes its schedule |
 | Parallel runs | Several runs of the same workflow, each harness step in its own fresh checkout; at most 2 runs per repository by default |
 | Loops and subworkflows | A workflow can call another; nesting stops at four levels |
-| Entry points | CLI, REST API, schedules, Mission Control. Web chat and webhooks are **Vision** |
+| Entry points | CLI, REST API, schedules, Mission Control. Web chat and webhooks are ⚪ **Vision** |
 
 ## Govern them
 
@@ -64,8 +64,9 @@ Everything below is on the `dev` branch unless marked **Partly built** or
 | `azhi doctor` | Database, Temporal, workers online, interpreter builds |
 | Audit log | Who changed secrets, published, approved, changed schedules or trust policies |
 
-- [Example workflows](examples): Seven installable workflows that put these together.
-- [Write a workflow](guides-write-a-workflow): From azhi init to a published, scheduled version.
+| | |
+|---|---|
+| [**Example workflows**](examples)<br>Seven installable workflows that put these together. | [**Write a workflow**](guides-write-a-workflow)<br>From azhi init to a published, scheduled version. |
 
 ---
 _Generated from `site/src/content/docs/features/index.mdx`. Edit the source in the repository; changes made in the wiki are overwritten._

@@ -1,6 +1,6 @@
 # Executors
 
-The built-in model agent, OpenCode and the Claude Agent SDK as pluggable executors with declared capabilities.
+_The built-in model agent, OpenCode and the Claude Agent SDK as pluggable executors with declared capabilities._
 
 An **executor** is what actually runs an `agent` node. Azhi does not hide the differences between them. Each one
 **declares its capabilities**, and the [run plan](concepts-run-plan) checks the workflow against them.
@@ -46,8 +46,7 @@ The checkout token is read-only and never written. At most 2 runs work on one re
 `npm run compare` runs 30 fixtures through two executors and writes `docs/executor-comparison.md`. It states
 which numbers are estimated and that OpenCode's usage is incomplete.
 
-> **Note**
->
+> [!NOTE]
 > OpenCode steps are the only way to use a GitHub Copilot or ChatGPT plan. Claude Pro and Max plans are used
 > through the Claude Agent SDK executor. See [Use a subscription, not API keys](guides-subscriptions).
 

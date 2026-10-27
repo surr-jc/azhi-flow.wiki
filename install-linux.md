@@ -1,6 +1,6 @@
 # Install on Linux
 
-Team install on Linux with deploy/install.sh, then add workers.
+_Team install on Linux with deploy/install.sh, then add workers._
 
 Linux is the reference platform: it runs the server **and** workers.
 
@@ -37,8 +37,7 @@ secrets). See the [hardware table](install#documented-hardware-team-install).
    deploy/install.sh
    ```
 
-> **Caution**
->
+> [!WARNING]
 > Do not delete `deploy/.env` while the database volume exists. The database keeps the password it was created
 > with.
 

@@ -1,7 +1,8 @@
 # What is different
 
-The Azhi Flow capabilities that are hard to find in comparable tools, and the honest caveats on each.
+_The Azhi Flow capabilities that are hard to find in comparable tools, and the honest caveats on each._
 
+> [!WARNING]
 > **Read this first: no single feature here is unique on its own**
 >
 > Visual workflows, coding agents, MCP, model routing, observability and RAG all exist elsewhere. What is
@@ -66,8 +67,7 @@ In the PR review and issue analysis workflows, a verifier or challenger on a **d
 to refute each finding or root cause in its own checkout. Only what survives at 80 out of 100 reaches the
 review or is called high confidence. See [Result confidence](features-confidence).
 
-> **Note**
->
+> [!NOTE]
 > The 80 is a **threshold the workflows enforce per finding**, not a measured precision. No benchmark has been
 > run yet; measuring it is the first remaining gap in the project's own review.
 
@@ -98,8 +98,7 @@ policy (`self`, `authors:<ids>`, `workspace-publishers`). In the demo, a second 
 | Alpha maturity | Phase 4 (first release) is only outlined. |
 | Authoring cost | A declarative YAML definition with compile-time checks is stricter than a prompt. That strictness is the product. |
 
-> **Tip**
->
+> [!TIP]
 > Next: [How it compares](compare) for when to pick another tool instead, or
 > [Project status](status) for what is built and what is vision.
 

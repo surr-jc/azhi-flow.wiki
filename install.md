@@ -1,6 +1,6 @@
 # Choose an install
 
-Pick between the team install (Docker) and local mode (no Docker), then follow the guide for Linux, macOS or Windows.
+_Pick between the team install (Docker) and local mode (no Docker), then follow the guide for Linux, macOS or Windows._
 
 Azhi Flow has two ways to run. They run the same code.
 
@@ -20,6 +20,7 @@ Azhi Flow has two ways to run. They run the same code.
 | Windows 10/11 | Inside **WSL2** (Ubuntu) | Yes, native, no WSL |
 | macOS | Server in Docker, development worker. Tested and working; workers not certified. | Not yet tested |
 
+> [!WARNING]
 > **Alpha caveat**
 >
 > Workers (the processes that run scripts and harnesses) are supported on **Linux only**. On Windows you work
@@ -49,10 +50,10 @@ migrations included). Image pulls were not measured; at 50 Mbit/s a cold install
 
 ## Pick your guide
 
-- [Linux](install-linux): Server with deploy/install.sh, then workers.
-- [macOS](install-macos): Docker Desktop for the server, native CLI and development worker.
-- [Windows](install-windows): WSL2 for the team install, or native local mode.
-- [Local mode](install-local-mode): One command, no Docker.
+| | |
+|---|---|
+| [**Linux**](install-linux)<br>Server with deploy/install.sh, then workers. | [**macOS**](install-macos)<br>Docker Desktop for the server, native CLI and development worker. |
+| [**Windows**](install-windows)<br>WSL2 for the team install, or native local mode. | [**Local mode**](install-local-mode)<br>One command, no Docker. |
 
 ---
 _Generated from `site/src/content/docs/install/index.mdx`. Edit the source in the repository; changes made in the wiki are overwritten._

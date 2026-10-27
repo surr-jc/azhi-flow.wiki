@@ -1,6 +1,6 @@
 # Action ledger
 
-How the tool gateway makes writes safe across retries and crashes, with effect classes, fencing and reconciliation.
+_How the tool gateway makes writes safe across retries and crashes, with effect classes, fencing and reconciliation._
 
 Agents retry. Processes crash. Without care, that means two Slack posts, two issues or two comments. Every tool
 call in Azhi passes through the **gateway**, which keeps an **action ledger**.
@@ -56,8 +56,7 @@ process, the same as a power loss.
 - **Alerts**: writes left in `outcome_unknown` raise an alert in Mission Control.
 - **Test runs**: `azhi test-node` mocks writes, so nothing reaches the ledger.
 
-> **Caution**
->
+> [!WARNING]
 > The ledger covers writes that go **through the gateway**. MCP servers that a coding-harness profile starts
 > itself do not, and the run plan marks them *unobservable*.
 

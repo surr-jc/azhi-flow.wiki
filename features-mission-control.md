@@ -1,6 +1,6 @@
 # Mission Control
 
-The Azhi Flow web app for operating workflows: what is running, waiting, failing and costing money.
+_The Azhi Flow web app for operating workflows: what is running, waiting, failing and costing money._
 
 Mission Control is the web app an operator keeps open all day (`azhi open`). It answers: *what is running, what
 is stuck, what needs me, what did it cost, and can I trust it?*

@@ -1,6 +1,6 @@
 # Cost and token control
 
-How Azhi limits and reports model spend, what is built, and what is still vision.
+_How Azhi limits and reports model spend, what is built, and what is still vision._
 
 ## Built today
 
@@ -45,8 +45,7 @@ relying on the built-in table.
 
 ## Vision, not built
 
-> **Caution**
->
+> [!WARNING]
 > These are the target, not current behavior.
 
 ```text

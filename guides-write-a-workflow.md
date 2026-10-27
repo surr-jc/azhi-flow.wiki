@@ -1,6 +1,6 @@
 # Write a workflow
 
-From azhi init to a validated, planned, tested, published and scheduled workflow.
+_From azhi init to a validated, planned, tested, published and scheduled workflow._
 
 A workflow is a **package**: a folder with `workflow.yaml` and the files it references (profiles, schemas,
 templates, scripts, knowledge). You can write it by hand, start from a template, or
@@ -87,8 +87,7 @@ nodes:
 | Run `azhi plan` in CI | Catches an unsatisfiable workflow before a scheduled run does |
 | Pin datasets by tag (`name@approved`) | Reproducible knowledge |
 
-> **Note**
->
+> [!NOTE]
 > The example tools in `examples/quality-report` return **fixture data**. Swap them for MCP tools against your
 > real systems before relying on the output.
 

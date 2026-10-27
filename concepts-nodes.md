@@ -1,6 +1,6 @@
 # Node types
 
-The eleven node types of an Azhi workflow, what each does, and whether it uses a model.
+_The eleven node types of an Azhi workflow, what each does, and whether it uses a model._
 
 A workflow is a graph of nodes in YAML (schema 2.0). Expressions use [CEL](https://cel.dev); there is no
 JavaScript eval anywhere.

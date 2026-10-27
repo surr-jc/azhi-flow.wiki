@@ -1,6 +1,6 @@
 # Approvals
 
-Human sign-off as a first-class node, with roles, expiry and structured decisions.
+_Human sign-off as a first-class node, with roles, expiry and structured decisions._
 
 An `approval` node pauses the run until a person decides. It is how you gate a risky step and how you satisfy the
 [taint rule](concepts-taint) for a write that follows untrusted data.

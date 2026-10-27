@@ -1,6 +1,6 @@
 # Result confidence
 
-How the PR review and issue analysis workflows check their own work, and what that does and does not prove.
+_How the PR review and issue analysis workflows check their own work, and what that does and does not prove._
 
 A single agent's single pass is not a result you should act on. Two shipped workflows add an adversarial check.
 
@@ -31,6 +31,7 @@ Findings need an `id` and a reproducible `scenario`, so each verdict attaches to
 
 ## What is not claimed
 
+> [!WARNING]
 > **80 is a threshold, not a measured precision**
 >
 > No benchmark has been run. The 80 is a bar the workflows **enforce per finding**. Measuring precision and recall

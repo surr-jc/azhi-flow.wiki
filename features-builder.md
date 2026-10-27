@@ -1,6 +1,6 @@
 # Build with chat
 
-Describe a workflow in conversation and get a compiled, reviewable draft package.
+_Describe a workflow in conversation and get a compiled, reviewable draft package._
 
 **Workflows › Build with chat** (`/ui/workflows/new`) turns a requirement into a workflow package by
 conversation. Authors and above can use it.
@@ -44,8 +44,7 @@ tool**. The builder **never asks for a token**: it names the credential and you 
 Each turn is in the audit log (`builder.turn`, with provider, model and token counts) and each save as
 `builder.saved`. The conversation stays in your browser tab; the server keeps no transcript.
 
-> **Note**
->
+> [!NOTE]
 > The builder's instructions are a skill file, `src/builder/skill.md`: how to interview, the `workflow.yaml`
 > reference, the rules the compiler enforces and the controls to offer. Edit it to change the builder's behavior.
 

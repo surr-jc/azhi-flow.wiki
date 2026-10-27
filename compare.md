@@ -1,7 +1,8 @@
 # How Azhi compares
 
-Azhi Flow against OpenCode, VS Code agent mode, Claude Code and the Agent SDK, n8n-style automation and LangGraph-style frameworks.
+_Azhi Flow against OpenCode, VS Code agent mode, Claude Code and the Agent SDK, n8n-style automation and LangGraph-style frameworks._
 
+> [!WARNING]
 > **Dated comparison**
 >
 > As of **6 October 2026**, from each product's public descriptions. These tools change quickly. Check their

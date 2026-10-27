@@ -1,6 +1,15 @@
-# Azhi Flow
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg">
+  <img src="images/logo-light.svg" alt="Azhi Flow" height="64">
+</picture>
+</p>
 
-Governed, durable agent workflows that say plainly what they can and cannot guarantee.
+<h1 align="center">Azhi Flow</h1>
+
+<p align="center">Governed, durable agent workflows that say plainly what they can and cannot guarantee.</p>
+
+<p align="center"><a href="overview"><b>What is Azhi Flow?</b></a> · <a href="install"><b>Install it</b></a> · <a href="unique"><b>What is different</b></a></p>
 
 ## The idea in one paragraph
 
@@ -11,19 +20,18 @@ every write, and it tells you **before** the run what is enforced and what is no
 
 ## What you get
 
-- **Durable runs**: Crash, restart or timeout and the run resumes. Retries by error class, cancellation, schedules in IANA timezones, and waits for offline workers. Built on Temporal.
-- **A plan before anything executes**: `azhi plan` marks every requirement native, bridged, unsupported or unverified, and every policy enforced, harness-enforced or unobservable. A run with blockers is refused.
-- **Exactly-once writes**: The tool gateway keeps an action ledger. Kill the process mid-Slack-post and exactly one message exists, and `azhi inspect` shows why.
-- **Prompt-injection guard**: An ungated write after an agent that read untrusted data fails to **compile**. It is caught at authoring time, not in production.
-- **Honest cost accounting**: Usage per turn, cost from declared pricing or "unavailable". Never guessed. Per-step budgets and daily/monthly spend limits.
-- **Bring your own harness**: Built-in model agent, OpenCode, Claude Agent SDK. Each declares what it can enforce and the plan checks it. Anthropic, OpenAI and GitHub Copilot models.
+| | |
+|---|---|
+| **Durable runs**<br>Crash, restart or timeout and the run resumes. Retries by error class, cancellation, schedules in IANA timezones, and waits for offline workers. Built on Temporal. | **A plan before anything executes**<br>`azhi plan` marks every requirement native, bridged, unsupported or unverified, and every policy enforced, harness-enforced or unobservable. A run with blockers is refused. |
+| **Exactly-once writes**<br>The tool gateway keeps an action ledger. Kill the process mid-Slack-post and exactly one message exists, and `azhi inspect` shows why. | **Prompt-injection guard**<br>An ungated write after an agent that read untrusted data fails to **compile**. It is caught at authoring time, not in production. |
+| **Honest cost accounting**<br>Usage per turn, cost from declared pricing or "unavailable". Never guessed. Per-step budgets and daily/monthly spend limits. | **Bring your own harness**<br>Built-in model agent, OpenCode, Claude Agent SDK. Each declares what it can enforce and the plan checks it. Anthropic, OpenAI and GitHub Copilot models. |
 
 ## Where to go next
 
-- [Install on your OS](install): Linux, macOS and Windows guides, plus a no-Docker local mode.
-- [How it compares](compare): Against OpenCode, VS Code agent mode, Claude Code, n8n-style tools and LangGraph-style frameworks.
-- [What is different](unique): The features that are hard to find elsewhere, and the honest caveats.
-- [Example workflows](examples): Weekly quality report, PR review, issue investigation, issue splitter and issue-to-PR delivery.
+| | |
+|---|---|
+| [**Install on your OS**](install)<br>Linux, macOS and Windows guides, plus a no-Docker local mode. | [**How it compares**](compare)<br>Against OpenCode, VS Code agent mode, Claude Code, n8n-style tools and LangGraph-style frameworks. |
+| [**What is different**](unique)<br>The features that are hard to find elsewhere, and the honest caveats. | [**Example workflows**](examples)<br>Weekly quality report, PR review, issue investigation, issue splitter and issue-to-PR delivery. |
 
 ## Platform support at a glance
 
@@ -33,8 +41,7 @@ every write, and it tells you **before** the run what is enforced and what is no
 | Windows 10/11 | Everything inside **WSL2**, or the experimental no-Docker local mode natively. |
 | macOS | Server in Docker plus a development worker. Tested and working; workers not certified. |
 
-> **Note**
->
+> [!NOTE]
 > This site describes what is on the `dev` branch. Anything not yet built is labelled **Vision** or
 > **Partly built** on the [status page](status), not presented as shipping.
 

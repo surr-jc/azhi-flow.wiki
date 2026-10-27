@@ -1,6 +1,6 @@
 # Security and trust
 
-Signed packages, worker trust policies, write-only secrets, isolation, redaction and authentication.
+_Signed packages, worker trust policies, write-only secrets, isolation, redaction and authentication._
 
 ## Packages are signed
 
@@ -52,8 +52,7 @@ The library's marketplace features only call `registry.modelcontextprotocol.io`,
 
 ## What is not covered
 
-> **Caution**
->
+> [!WARNING]
 > - MCP servers a harness profile starts itself are **unobservable**: not in the gateway, not in the ledger.
 > - A `local` MCP server is a program that runs on a worker. Import only ones you trust.
 > - Alpha software: it has not had an external security audit.

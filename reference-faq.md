@@ -1,6 +1,6 @@
 # FAQ
 
-Short answers to common questions about Azhi Flow.
+_Short answers to common questions about Azhi Flow._
 
 ## Is Azhi Flow a replacement for Claude Code, OpenCode or Copilot?
 

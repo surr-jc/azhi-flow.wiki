@@ -1,4 +1,7 @@
-**[Home](Home)**
+<a href="Home"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg">
+  <img src="images/logo-light.svg" alt="Azhi Flow" height="32">
+</picture></a>
 
 **Start here**
 

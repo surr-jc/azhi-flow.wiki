@@ -1,6 +1,6 @@
 # First run
 
-Register an example, check its plan, test a node, and run your first governed workflow.
+_Register an example, check its plan, test a node, and run your first governed workflow._
 
 This assumes the server and a worker are up (`npx azhi doctor` is green). If you work on Azhi itself from a
 checkout, see the contributor sequence at the bottom.
@@ -58,6 +58,7 @@ The example profile uses Anthropic. To use OpenAI, set `model: {provider: openai
 | `azhi inspect <run> --context analyse` | The context manifest: what the model saw on each turn |
 | `azhi open <run>` | A link to the run page with graph, timeline, ledger, policy coverage and usage |
 
+> [!TIP]
 > **See the taint rule fire**
 >
 > Delete the `guard:` line on the Slack post in the flagship and run `azhi plan` again. You get

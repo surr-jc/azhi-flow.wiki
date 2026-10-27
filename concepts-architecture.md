@@ -1,6 +1,6 @@
 # Architecture
 
-The server, Temporal, PostgreSQL, the tool gateway and the workers, and how a run flows through them.
+_The server, Temporal, PostgreSQL, the tool gateway and the workers, and how a run flows through them._
 
 ## The pieces
 
@@ -57,6 +57,7 @@ The server, Temporal, PostgreSQL, the tool gateway and the workers, and how a ru
 | 10 | The flagship's Slack post passes the taint rule through a CEL guard |
 | 11 | Per-publisher signing keys under a workspace root |
 
+> [!NOTE]
 > **Local mode swaps two parts, not the design**
 >
 > In [local mode](install-local-mode), PostgreSQL becomes embedded PGlite and Temporal becomes its

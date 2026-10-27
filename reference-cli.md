@@ -1,6 +1,6 @@
 # CLI reference
 
-Every azhi command, grouped by what you are trying to do.
+_Every azhi command, grouped by what you are trying to do._
 
 Run from a checkout with `npx azhi <command>` (or `npm run azhi -- <command>` to run from source). `azhi --help`
 and `azhi <command> --help` are authoritative; this page is a map.

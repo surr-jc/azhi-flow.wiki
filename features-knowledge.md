@@ -1,6 +1,6 @@
 # Knowledge and citations
 
-Datasets with hybrid retrieval, immutable published revisions, and numbered citations to excerpts.
+_Datasets with hybrid retrieval, immutable published revisions, and numbered citations to excerpts._
 
 Answers should come with sources. Azhi's knowledge datasets give agents and `retrieve` nodes **numbered citations
 to immutable excerpts**, with an as-of time per source.
@@ -24,6 +24,7 @@ npx azhi dataset revoke quality-guidelines <document>                          #
 
 An `agent` node takes `datasets: [quality-guidelines@approved]`. A `retrieve` node uses `top_k` to bound context.
 
+> [!WARNING]
 > **Alpha limits**
 >
 > The alpha embedder is lexical-hash, **not a neural model**. Retrieval quality will improve when a real embedder

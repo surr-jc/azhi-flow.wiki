@@ -1,6 +1,6 @@
 # Workers and OpenCode tools
 
-What a worker host needs, how to install ripgrep, and the optional token-saving, DCP and OpenCode 2 settings.
+_What a worker host needs, how to install ripgrep, and the optional token-saving, DCP and OpenCode 2 settings._
 
 The server image never runs scripts or harnesses. **Workers do.** A worker is a Linux host (in the alpha) that
 runs `azhi worker start`, with the tools your workflows need.
@@ -66,8 +66,7 @@ OpenCode plugin into the tools folder (about 180 MB). It is AGPL-3.0-or-later, s
   default. Change them with `AZHI_DCP_MIN_CONTEXT` and `AZHI_DCP_MAX_CONTEXT` (a token count such as `30000`, or a
   share of the context window such as `40%`).
 
-> **Caution**
->
+> [!WARNING]
 > Check quality and cost before turning DCP on for a workflow.
 
 ## Optional: OpenCode 2 (preview)

@@ -1,6 +1,6 @@
 # Context manifest
 
-A per-turn record of exactly what the model saw, including what Azhi could not observe.
+_A per-turn record of exactly what the model saw, including what Azhi could not observe._
 
 "What did the model actually see?" is the first question after a surprising result. Azhi records the answer for
 **every turn** of every agent step.

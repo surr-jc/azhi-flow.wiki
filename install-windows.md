@@ -1,6 +1,6 @@
 # Install on Windows
 
-Run Azhi Flow on Windows 10/11 inside WSL2 for the team install, or natively with experimental local mode.
+_Run Azhi Flow on Windows 10/11 inside WSL2 for the team install, or natively with experimental local mode._
 
 There are two routes on Windows. Pick one.
 
@@ -98,8 +98,7 @@ on the next start.
   without them, but they may affect OpenCode steps. Run `npm approve-scripts --allow-scripts-pending`, review,
   then `npm install` again.
 
-> **Tip**
->
+> [!TIP]
 > See [Troubleshooting](install-troubleshooting) for common failures, and [First run](install-first-run) for
 > what to do once it is up.
 

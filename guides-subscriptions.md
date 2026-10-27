@@ -1,6 +1,6 @@
 # Use a subscription, not API keys
 
-Run agent steps on a ChatGPT, GitHub Copilot or Claude plan you already pay for.
+_Run agent steps on a ChatGPT, GitHub Copilot or Claude plan you already pay for._
 
 Agent steps can run on a subscription you already pay for, as long as the step uses the runtime that plan's owner
 allows.
@@ -70,6 +70,7 @@ executor: claude-agent-sdk
   to a Claude plan.
 - Usage counts against the plan's limits. Cost is unavailable unless you set `pricing` in the profile.
 
+> [!WARNING]
 > **Your plan, your terms**
 >
 > This is for your own Azhi with your own plan. A hosted Azhi serving other people must use API keys. Check each

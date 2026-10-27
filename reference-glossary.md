@@ -1,6 +1,6 @@
 # Glossary
 
-The terms Azhi Flow uses, in one place.
+_The terms Azhi Flow uses, in one place._
 
 | Term | Meaning |
 |---|---|

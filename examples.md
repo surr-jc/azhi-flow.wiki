@@ -1,6 +1,6 @@
 # Example workflows
 
-The installable workflows that ship with Azhi Flow, what each does and what it needs.
+_The installable workflows that ship with Azhi Flow, what each does and what it needs._
 
 Install any example from Mission Control's **Examples** page or the CLI. Check what it needs first:
 
@@ -60,8 +60,7 @@ deliverable, more than `split_max_files` (5) files, or a sensitive area in more 
 may leave slices out. Something that is not code stops, and nothing is created. Run it **before** the delivery
 workflow.
 
-> **Note**
->
+> [!NOTE]
 > The older delivery workflows (`sdlc`, `sdlc-implement`, `ai-sdlc`) are no longer offered. They live on as test
 > fixtures; their docs remain for the engine features they describe.
 

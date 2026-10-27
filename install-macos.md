@@ -1,7 +1,8 @@
 # Install on macOS
 
-Run the Azhi Flow server on a Mac with Docker Desktop and a native CLI and development worker.
+_Run the Azhi Flow server on a Mac with Docker Desktop and a native CLI and development worker._
 
+> [!WARNING]
 > **Tested and working; workers not certified**
 >
 > This install is tested and working on macOS. Workers are still not certified on macOS in the alpha, so for

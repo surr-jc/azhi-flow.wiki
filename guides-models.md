@@ -1,6 +1,6 @@
 # Choose providers and models
 
-How profiles, workflow defaults and per-run choices decide which model each agent step uses.
+_How profiles, workflow defaults and per-run choices decide which model each agent step uses._
 
 Agent steps get their model from a **profile** (`profiles/<name>@<n>.yaml`). A profile either **names** a model
 (`name: claude-opus-5.5`) or says `name: default`, which leaves the choice to the server

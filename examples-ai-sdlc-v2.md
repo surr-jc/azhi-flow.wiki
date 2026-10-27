@@ -1,6 +1,6 @@
 # AI-SDLC v2: issue to pull request
 
-Governed delivery from a GitHub issue to a draft pull request, with two human approvals and an honest statement of how much was verified.
+_Governed delivery from a GitHub issue to a draft pull request, with two human approvals and an honest statement of how much was verified._
 
 Give it a GitHub issue. It checks the ticket is ready, plans the change, builds it, has an independent reviewer
 and a verifier challenge it, and, **after a person approves**, pushes a branch and opens a pull request. Nothing
@@ -59,6 +59,7 @@ it, and the plan would look for code that is not there.
 - In static mode, only the tests the agent touched run, not the full suite.
 - Policy and rules added by the change are checked by reading and by those tests, not by a person's trial.
 
+> [!TIP]
 > **Pair it with the splitter**
 >
 > Run `issue-splitter` first. This workflow sends back a ticket that fails its readiness check; the splitter turns

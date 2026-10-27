@@ -1,6 +1,6 @@
 # What is Azhi Flow?
 
-A self-hosted runtime for AI workflows where code, agents, MCP tools, knowledge and human approvals are nodes of one durable, governed workflow.
+_A self-hosted runtime for AI workflows where code, agents, MCP tools, knowledge and human approvals are nodes of one durable, governed workflow._
 
 Azhi Flow is a **self-hosted runtime for AI workflows**. Deterministic code, agents, MCP tools, knowledge
 and human approvals run as nodes of one durable, governed workflow. Every run shows what the agent saw,
@@ -12,18 +12,18 @@ The name comes from ஆழி (*aazhi*, "sea"). The logo is the letter ழ (*zha
 
 | Problem teams hit with agents today | How Azhi answers it | State |
 |---|---|---|
-| Agent runs die halfway and redo or lose work | Durable runs on Temporal: retries by error class, cancellation, `worker_offline` waits, schedules | **Built** |
-| A retried agent posts or writes twice | Tool gateway with an action ledger and effect classes | **Built** |
-| Nobody can say what the agent was allowed to do before it ran | The run plan (`azhi plan`); runs with blockers are refused | **Built** |
-| Policies that look enforced but are not | Policy coverage: enforced, harness-enforced or unobservable, per executor | **Built** |
-| Prompt injection from untrusted data flowing into writes | Compile-time taint rule | **Built** |
-| "What did the model actually see?" | A context manifest per turn | **Built** |
-| Surprise model bills | Per-turn usage, cost from declared pricing or "unavailable", step budgets, spend limits | **Built** |
-| Locked to one agent harness | Pluggable executors that declare their capabilities | **Built** |
-| Locked to one model vendor | Profiles choose Anthropic, OpenAI or GitHub Copilot | **Built** |
-| Human sign-off on risky steps | Approval nodes in the CLI and Mission Control | **Built** |
-| Answers without sources | Datasets with hybrid retrieval and numbered citations to immutable excerpts | **Built** (alpha embedder is lexical-hash, not a neural model) |
-| Untrusted workflow code on workers | Signed packages, per-publisher keys, worker trust policies | **Built** |
+| Agent runs die halfway and redo or lose work | Durable runs on Temporal: retries by error class, cancellation, `worker_offline` waits, schedules | 🟢 **Built** |
+| A retried agent posts or writes twice | Tool gateway with an action ledger and effect classes | 🟢 **Built** |
+| Nobody can say what the agent was allowed to do before it ran | The run plan (`azhi plan`); runs with blockers are refused | 🟢 **Built** |
+| Policies that look enforced but are not | Policy coverage: enforced, harness-enforced or unobservable, per executor | 🟢 **Built** |
+| Prompt injection from untrusted data flowing into writes | Compile-time taint rule | 🟢 **Built** |
+| "What did the model actually see?" | A context manifest per turn | 🟢 **Built** |
+| Surprise model bills | Per-turn usage, cost from declared pricing or "unavailable", step budgets, spend limits | 🟢 **Built** |
+| Locked to one agent harness | Pluggable executors that declare their capabilities | 🟢 **Built** |
+| Locked to one model vendor | Profiles choose Anthropic, OpenAI or GitHub Copilot | 🟢 **Built** |
+| Human sign-off on risky steps | Approval nodes in the CLI and Mission Control | 🟢 **Built** |
+| Answers without sources | Datasets with hybrid retrieval and numbered citations to immutable excerpts | 🟢 **Built** (alpha embedder is lexical-hash, not a neural model) |
+| Untrusted workflow code on workers | Signed packages, per-publisher keys, worker trust policies | 🟢 **Built** |
 
 ## Who it is for
 
@@ -35,6 +35,7 @@ The name comes from ஆழி (*aazhi*, "sea"). The logo is the letter ழ (*zha
 
 ## Who it is not for
 
+> [!WARNING]
 > **Be sure before you adopt it**
 >
 > - It is **not** an in-editor assistant. If you want interactive coding in your IDE, use that tool directly. Several

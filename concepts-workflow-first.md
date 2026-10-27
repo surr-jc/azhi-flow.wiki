@@ -1,6 +1,6 @@
 # Workflow-first design
 
-Why Azhi starts from a workflow and treats the agent as one node, and what that does for cost and control.
+_Why Azhi starts from a workflow and treats the agent as one node, and what that does for cost and control._
 
 Most agent tools start from an agent and hand it tools:
 

@@ -1,6 +1,6 @@
 # Environment variables
 
-The AZHI_* variables for the installer, server, workers, models and OpenCode steps.
+_The AZHI_* variables for the installer, server, workers, models and OpenCode steps._
 
 Set server variables in `deploy/.env` (team install) or in the shell before `azhi up` (local mode). Set worker
 variables on the worker host.
