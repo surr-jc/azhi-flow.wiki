@@ -2,6 +2,12 @@
 
 _Run Azhi Flow on Windows 10/11 inside WSL2 for the team install, or natively with experimental local mode._
 
+> [!TIP]
+> **Simplest: the installer**
+>
+> For one person on one machine, the [desktop app](install-desktop-app) is an installer with no Node.js, Docker or
+> WSL needed (unsigned beta). The two routes below are for the team install and for running from a checkout.
+
 There are two routes on Windows. Pick one.
 
 ### WSL2 (team install)

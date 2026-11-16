@@ -30,7 +30,7 @@ every write, and it tells you **before** the run what is enforced and what is no
 
 | | |
 |---|---|
-| [**Install on your OS**](install)<br>Linux, macOS and Windows guides, plus a no-Docker local mode. | [**How it compares**](compare)<br>Against OpenCode, VS Code agent mode, Claude Code, n8n-style tools and LangGraph-style frameworks. |
+| [**Install on your OS**](install)<br>A desktop installer for Windows and macOS (beta), Linux, macOS and Windows guides, plus a no-Docker local mode. | [**How it compares**](compare)<br>Against OpenCode, VS Code agent mode, Claude Code, n8n-style tools and LangGraph-style frameworks. |
 | [**What is different**](unique)<br>The features that are hard to find elsewhere, and the honest caveats. | [**Example workflows**](examples)<br>Weekly quality report, PR review, issue investigation, issue splitter and issue-to-PR delivery. |
 
 ## Platform support at a glance
@@ -38,8 +38,8 @@ every write, and it tells you **before** the run what is enforced and what is no
 | Platform | Supported as |
 |---|---|
 | Linux | Server and workers. The reference platform. |
-| Windows 10/11 | Everything inside **WSL2**, or the experimental no-Docker local mode natively. |
-| macOS | Server in Docker plus a development worker. Tested and working; workers not certified. |
+| Windows 10/11 | Everything inside **WSL2**, the experimental no-Docker local mode natively, or the unsigned [desktop app](install-desktop-app) (beta). |
+| macOS | Server in Docker plus a development worker. Tested and working; workers not certified. A [desktop app](install-desktop-app) beta is built but not yet launched on a Mac. |
 
 > [!NOTE]
 > This site describes what is on the `dev` branch. Anything not yet built is labelled **Vision** or

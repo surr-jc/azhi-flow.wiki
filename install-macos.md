@@ -8,6 +8,13 @@ _Run the Azhi Flow server on a Mac with Docker Desktop and a native CLI and deve
 > This install is tested and working on macOS. Workers are still not certified on macOS in the alpha, so for
 > production use, run the worker on a Linux host instead.
 
+> [!TIP]
+> **Or the installer**
+>
+> For one person on one machine there is also a [desktop app](install-desktop-app) (a `.dmg`, no Node.js or Docker
+> needed). It is an unsigned beta whose macOS builds have not been launched on a Mac yet. This page covers the
+> Docker-based team install.
+
 ## How it works on a Mac
 
 Docker Desktop runs the server stack (PostgreSQL, Temporal, the Azhi server). The CLI and a **development

@@ -13,6 +13,7 @@
 **Setup guides**
 
 - [Choose an install](install)
+- [Desktop app (beta)](install-desktop-app)
 - [Linux](install-linux)
 - [macOS](install-macos)
 - [Windows](install-windows)
